@@ -1,5 +1,7 @@
 # AfterFormat
 
+<img width="256" height="256" alt="AfterFormat  Logo" src="https://github.com/user-attachments/assets/f2bdcbd2-ac25-4b8e-bf73-d38921f27146" />
+
 ### A Guide That Helps You When You Format Your PC
 
 Reinstalling Windows gives your computer a fresh start, but there’s often a lot to set up afterward: drivers, updates, everyday apps, and personal settings. **AfterFormat** is a simple guide to help you remember the important steps and work through them at your own pace.
