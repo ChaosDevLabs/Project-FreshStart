@@ -1,6 +1,7 @@
 # FreshStart
 
-<img width="256" height="256" alt="AfterFormat  Logo" src="https://github.com/user-attachments/assets/f2bdcbd2-ac25-4b8e-bf73-d38921f27146" />
+<img width="256" height="256" alt="256X256 FreshStart" src="https://github.com/user-attachments/assets/e861e052-7586-42a8-a9ad-e17581192b3f" />
+
 
 ### A Guide That Helps You When You Format Your PC
 
