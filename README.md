@@ -1,31 +1,39 @@
 # AfterFormat
-<img width="256" height="256" alt="AfterFormat  Logo" src="https://github.com/user-attachments/assets/f2bdcbd2-ac25-4b8e-bf73-d38921f27146" />
 
-### A guide to setting up your PC after a format.
+### A Guide That Helps You When You Format Your PC
 
-A fresh Windows install is a clean slate—but it can be hard to remember what to set up next. **AfterFormat** helps you work through the essentials and get your PC ready to use again.
+Reinstalling Windows gives your computer a fresh start, but there’s often a lot to set up afterward: drivers, updates, everyday apps, and personal settings. **AfterFormat** is a simple guide to help you remember the important steps and work through them at your own pace.
 
-## ✨ Features
+## ✨ What it does
 
-- A simple Windows Forms interface
-- A clear guide for post-format setup
+AfterFormat brings common post-format setup tasks together in one place. Use it as a reminder while you configure your PC, install the software you need, and make Windows feel like yours again.
+
+The goal is to keep the process clear and approachable—so you can focus on setting up your computer instead of trying to remember every little thing you might have missed.
+
+## 🧰 Features
+
+- A straightforward Windows Forms interface
+- A practical guide for setting up a PC after formatting
 - A live date and time display
-- .NET, Useful Softwares Can be downloaded by AfterFormat
+- A lightweight desktop app built with C#
 
 ## 🚀 Getting started
 
-1. Open the [Releases](NOT RELEASED YET) page.
+1. Open the [NOTE RELEASED YET] page.
 2. Download the latest version.
-3. Run the application and follow the guide.
+3. Run AfterFormat and follow the setup guide.
+4. Mark off or complete each step as you prepare your PC.
 
-## 🛠️ Built with
+## 🖥️ Built with
 
 - C#
 - Windows Forms
+- Visual Studio
+
+## 📌 Project status
+
+AfterFormat is a work in progress. The guide and app may change as new features are added and existing parts are improved.
 
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
-
-# NOTE FROM THE DEVELOPER:
--- This project isn't finished yet. I am working on it. When i finish it i will publish it to the public and you guys will can access the code.
