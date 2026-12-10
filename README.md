@@ -21,7 +21,7 @@ The goal is to keep the process clear and approachable—so you can focus on set
 
 ## 🚀 Getting started
 
-1. Open the [NOTE RELEASED YET] page.
+1. Open the [NOT RELEASED YET] page.
 2. Download the latest version.
 3. Run AfterFormat and follow the setup guide.
 4. Mark off or complete each step as you prepare your PC.
@@ -43,5 +43,5 @@ This project is licensed under the [MIT License](LICENSE).
 
 
 
-### 💻 Built By: = -ChaosDevLabs-
+### 💻 Built By:  -ChaosDevLabs-
 <img width="128" height="128" alt="LOGO" src="https://github.com/user-attachments/assets/6edeb2a9-74d1-42e3-9b26-0363cf4c4d26" />
