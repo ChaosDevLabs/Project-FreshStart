@@ -34,8 +34,14 @@ The goal is to keep the process clear and approachable—so you can focus on set
 
 ## 📌 Project status
 
-AfterFormat is a work in progress. The guide and app may change as new features are added and existing parts are improved.
+AfterFormat is work in progress. And it's not finished yet. The guide and app may change as new features are added and existing parts are improved.
+
 
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
+
+
+
+### 💻 Built By: = -ChaosDevLabs-
+<img width="128" height="128" alt="LOGO" src="https://github.com/user-attachments/assets/6edeb2a9-74d1-42e3-9b26-0363cf4c4d26" />
