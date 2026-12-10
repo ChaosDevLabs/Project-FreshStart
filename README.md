@@ -43,5 +43,5 @@ This project is licensed under the [MIT License](LICENSE).
 
 
 
-### 💻 Built By:  -ChaosDevLabs-
+### 💻 Built By:  -ChaosDevLabs- And This project is inspired from https://github.com/caglaryalcin/after-format
 <img width="128" height="128" alt="LOGO" src="https://github.com/user-attachments/assets/6edeb2a9-74d1-42e3-9b26-0363cf4c4d26" />
